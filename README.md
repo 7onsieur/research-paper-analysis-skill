@@ -1,32 +1,44 @@
-# Research Paper Analysis Skill
+# Academic Agent Skills Toolkit
 
-A reusable AI instruction set for analysing academic papers in business, management, innovation and entrepreneurship. It covers theory, methods, findings, limitations, research gaps, managerial implications and teaching suggestions, with a short narrative synthesis.
+A practical collection of six reusable AI instruction sets for academics, lecturers, researchers and students. Analyse papers, evaluate evidence, develop learning objectives, build active-learning sessions and audit teaching resources. No programming is required for the conversational route.
 
-## Folder structure
+An agent skill is a folder of instructions and supporting references, not an independent AI agent. The AI reads the skill and performs the task. An orchestrator selects and coordinates skills; a connected application grants separate, authenticated access to files and other actions.
 
-```text
-README.md
-research-paper-analysis/
-  SKILL.md
-  references/
-    domain-notes.md
-```
+## Start here
 
-`SKILL.md` contains the workflow, output requirements and quality checks. `references/domain-notes.md` provides optional domain-specific guidance.
+1. Choose **Code → Download ZIP** on GitHub and extract it. Keep each skill folder intact.
+2. Choose a paper you are authorised to provide, or a stable link to a lawfully accessible version. No papers are bundled.
+3. Follow the [platform setup guide](guides/platform-setup.md). For the simplest route, attach or paste the relevant SKILL.md and reference files in a fresh chat.
+4. Copy a [workflow prompt](examples/workflows.md). Start with the single-paper example, then try sequential or orchestrated work.
+5. Ask the AI to show its source locations, skills actually read, assumptions and checks. Inspect the output against the paper before using it. Faculty review remains necessary for teaching and assessment.
 
-## Download and use
+## The six skills
 
-1. On GitHub, choose **Code → Download ZIP** and extract it.
-2. Open a new chat in Grok, ChatGPT, Claude or another AI platform that accepts files. Attach `SKILL.md`, the optional domain notes when useful, and a paper you are authorised to share. If Markdown uploads are unavailable, paste the file contents instead.
-3. Ask: “Follow the supplied SKILL.md instructions. Consult domain-notes.md when relevant. Analyse the attached paper, distinguishing the authors’ claims from your interpretations. Identify any missing source material.”
-4. Check the analysis against the original paper, especially evidence, quotations and methodological claims.
+| Skill | Purpose |
+|---|---|
+| [Research Paper Analysis](research-paper-analysis/SKILL.md) | Structured paper analysis: theory, methods, findings, limitations, gaps and implications. |
+| [Scientific Critical Thinking](scientific-critical-thinking/SKILL.md) | Appraise study design, evidence and inference. |
+| [Learning Objectives Designer](learning-objectives-designer/SKILL.md) | Define measurable objectives and align them with assessment. Originally designed for biomedical education; adapt the examples to your discipline. |
+| [PBL/RBL Session Builder](pbl-rbl-session-builder/SKILL.md) | Design problem- and research-based learning activities. |
+| [Teaching Evidence Audit](teaching-evidence-audit/SKILL.md) | Check source fidelity, assessment alignment and readiness. |
+| [Academic Workflow Orchestrator](academic-workflow-orchestrator/SKILL.md) | Select the smallest appropriate workflow, coordinate handovers and repair failed checks. |
 
-## Customise and test
+The original research-paper-analysis folder and its references are unchanged. For standalone use, attach its SKILL.md, [domain notes](research-paper-analysis/references/domain-notes.md) if useful, and the paper. Prompt: "Follow the supplied SKILL.md instructions. Consult domain-notes.md when relevant. Analyse the attached paper, distinguishing the authors' claims from your interpretations. Identify any missing source material."
 
-Keep a copy of the original files. Ask the AI to propose changes to the instructions (for example, shorter outputs or deeper methodology review), inspect the changes, and save a revised version. Keep the reference folder and internal paths intact. Test with a paper you know, checking the required headings, evidence accuracy and separation of interpretation from author claims. Compare with a fresh chat using the same model and task without explicitly supplying the skill; repeat across multiple papers. A single comparison does not establish improvement.
+## Guides and examples
 
-## Platform compatibility and limitations
+- [Setup: ChatGPT, Claude and Copilot](guides/platform-setup.md)
+- [Copyable prompts and worked workflow examples](examples/workflows.md)
+- [Connected applications, permissions and approval](guides/connected-applications.md)
+- [Test evidence and limitations](guides/validation.md)
+- [Attribution, licensing and external dependencies](notices/ATTRIBUTION.md)
 
-Uploading or pasting Markdown instructions is portable reuse, not native installation. For platforms supporting native agent skills, follow their current installation documentation and verify that the skill and references can be retrieved. Do not rely on an AI's assertion that installation succeeded. File support, automatic retrieval and output quality vary by platform and account. This skill cannot guarantee accurate analysis or access to complete papers; human verification is essential. Do not upload confidential student data, unpublished research or restricted materials without permission.
+## Customise and verify
 
-No licence has been added. Public visibility does not itself grant an open-source licence; obtain permission before redistribution or other uses requiring it.
+Keep an untouched copy. Edit a personal copy only where the licence or permission allows; preserve relative reference paths. Test with a paper you know, compare claims against the original, check the output contract and compare with a fresh chat without the skill. Repeat across papers. A successful example does not prove improvement or equivalent results across AI platforms.
+
+The workflows have been rehearsed through conversational instruction-following. Native installation and independent execution in other platforms are not yet verified. See the validation guide for precise boundaries. No paid API, scripts or connected application is required for the basic route. Platform plans and institutional policies can limit access.
+
+## Licensing
+
+There is no blanket repository-wide open-source licence. The included upstream skills retain their MIT or CC BY 4.0 terms; see the attribution guide. Original research-analysis, audit and orchestration instructions are published with the repository owner's authorisation, with no additional licence assigned. Obtain permission for uses that require it. Do not assume public access to an academic paper grants redistribution rights.
